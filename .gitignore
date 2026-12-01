@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+
+# Editores
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
